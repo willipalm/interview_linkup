@@ -1,0 +1,75 @@
+{
+ "_fetched": "2026-11-28T20:36:43+00:00",
+ "cves": {
+  "CVE-2026-40217": {
+   "published": "2026-04-10T14:16:36.307",
+   "description": "LiteLLM through 2026-04-08 allows remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
+   "metrics": [
+    {
+     "type": "cvssMetricV31",
+     "source": "cve@mitre.org",
+     "baseScore": 8.8
+    },
+    {
+     "type": "cvssMetricV31",
+     "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c",
+     "baseScore": 8.8
+    }
+   ]
+  },
+  "CVE-2026-123158": {
+   "published": "2026-11-05T16:17:47.110",
+   "description": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.",
+   "metrics": [
+    {
+     "type": "cvssMetricV31",
+     "source": "cve@mitre.org",
+     "baseScore": 8.1
+    }
+   ]
+  },
+  "CVE-2026-123890": {
+   "published": "2026-11-19T15:17:25.407",
+   "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+   "metrics": [
+    {
+     "type": "cvssMetricV31",
+     "source": "security@vmware.com",
+     "baseScore": 9.8
+    }
+   ]
+  },
+  "CVE-2026-132165": {
+   "published": "2026-11-26T01:17:10.290",
+   "description": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+   "metrics": [
+    {
+     "type": "cvssMetricV31",
+     "source": "nvd@nist.gov",
+     "baseScore": 9.8
+    },
+    {
+     "type": "cvssMetricV31",
+     "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+     "baseScore": 8.1
+    }
+   ]
+  },
+  "CVE-2026-115731": {
+   "published": "2026-11-03T21:17:01.867",
+   "description": "Deserialization of untrusted data in the report-processing code of Puppet, as used by Puppet Server, in the affected releases, allows a client that holds any CA-signed agent certificate to execute arbitrary code on the Puppet Server as its service user by submitting a report containing a crafted rich-data type via PUT request. Where the certificate authority autosigns requests without strong verification, an unauthenticated network attacker can obtain such a certificate.",
+   "metrics": [
+    {
+     "type": "cvssMetricV40",
+     "source": "security@puppet.com",
+     "baseScore": 9.4
+    },
+    {
+     "type": "cvssMetricV31",
+     "source": "nvd@nist.gov",
+     "baseScore": 9.9
+    }
+   ]
+  }
+ }
+}

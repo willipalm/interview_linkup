@@ -1,0 +1,17 @@
+{
+ "_about": "Sources that can't be fetched automatically (Reuters returns 401 to scripts). The user pasted the article on 2026-11-28; only the short passages the gold relies on are kept here, verbatim, not the article. build_bench3.py --fetch never overwrites this file.",
+ "docs": {
+  "REUTERS-RENT-FREEZE": {
+   "url": "https://www.reuters.com/world/us/new-york-court-upholds-mayor-mamdanis-rent-freeze-2026-11-25/",
+   "published": "2026-11-26T00:16:00+01:00",
+   "byline": "Maria Tsvetkova, Reuters",
+   "provided": "2026-11-28, pasted by the user",
+   "excerpts": {
+    "court": "NEW YORK, Nov 25 (Reuters) - The New York state Supreme Court on Wednesday upheld New York City Mayor Zohran Mamdani's rent freeze for nearly half of the city's rental units and denied a petition filed by a group of landlords.",
+    "units": "The landlords argued that the decision by the Rent Guidelines Board to freeze rents for rent-stabilized apartments, which account for 1 million of the city's 2.3 million rental units, was influenced by Mamdani's loyalists on the board and therefore was not independent.",
+    "judge": "Justice Brendan Lantry ruled the landlords failed to show that the rent freeze was unreasonable, arbitrary, or capricious and that Mamdani had the right to appoint Rent Guidelines Board members who were on board with his agenda.",
+    "leases": "The rent freeze applies to rent-stabilized apartments for one-year and two-year leases up for renewal between October 1, 2026, and September 30 next year."
+   }
+  }
+ }
+}

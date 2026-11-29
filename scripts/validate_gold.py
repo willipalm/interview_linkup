@@ -2,7 +2,7 @@
 """Validate the gold set and print its distribution.
 
 Usage:
-    python scripts/validate_gold.py gold/gold_set.jsonl [--csv gold/gold_set.csv] [--today YYYY-MM-DD]
+    python scripts/validate_gold.py gold/bench3/bench3_set.jsonl [--csv gold/bench3/bench3_set.csv] [--today YYYY-MM-DD]
 
 Exit code 1 if any hard error (schema, enum, keep-gate, duplicate id).
 Expired rows and missed mix targets are reported as warnings.

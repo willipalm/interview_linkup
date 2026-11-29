@@ -3,8 +3,8 @@
 afterwards by a Claude Code session from a blinded handoff folder, then ingested into the normal scorecard.
 
     # optional, before the run: blind query rewrites for the linkup-rewritten arm (a Claude Code session writes them)
-    .venv/bin/python scripts/retrieval_run.py rewrite-prompts --gold bench2
-    .venv/bin/python scripts/retrieval_run.py run --gold bench2 --tuned configs/linkup_tuned.json
+    .venv/bin/python scripts/retrieval_run.py rewrite-prompts --gold bench3
+    .venv/bin/python scripts/retrieval_run.py run --gold bench3
     #   -> runs/<id>-retrieval/: retrieval.jsonl, retrieval_scorecard.md, handoff/ (tasks for Claude Code)
     # Claude Code session: follow runs/<id>-retrieval/handoff/INSTRUCTIONS.md, step 1 -> handoff/answers.jsonl
     .venv/bin/python scripts/retrieval_run.py grade-prompts runs/<id>-retrieval
@@ -40,7 +40,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import run_eval as R  # noqa: E402  (importing makes no API calls)
 import simpleqa_grader as sqa  # noqa: E402
-from research_backends import RESEARCH_BACKENDS, ResearchError  # noqa: E402
+try:  # research endpoints were dropped (cost); the client is archived in old_experiments/scripts/
+    from research_backends import RESEARCH_BACKENDS, ResearchError  # noqa: E402
+except ImportError:
+    RESEARCH_BACKENDS, ResearchError = {}, RuntimeError
 from search_backends import BACKENDS, SearchError  # noqa: E402
 
 SEARCH_ARMS = ["linkup-standard", "linkup-deep", "linkup-tuned", "linkup-fast", "linkup-rewritten", "perplexity", "parallel"]
@@ -52,7 +55,7 @@ REWRITES_DIR = ROOT / "gold" / "rewrites"
 
 def is_research(row) -> bool:
     """Research rows: finance and multi-hop questions, never point-in-time rows (the research endpoints have no
-    reliable upper date bound). bench2 rows carry an explicit flag; for bench1, multi-hop = hops >= 2 and finance =
+    reliable upper date bound). bench3 rows carry an explicit flag; otherwise multi-hop = hops >= 2 and finance =
     an investment-team question whose answer is a number."""
     if row.get("point_in_time"):
         return False
@@ -63,6 +66,11 @@ def is_research(row) -> bool:
 
 def is_research_arm(cfg) -> bool:
     return bool(cfg.get("research"))
+
+
+def is_baseline_arm(cfg) -> bool:
+    """A non-vendor reference arm whose answers come from a Claude Code session (claude-websearch)."""
+    return bool(cfg.get("baseline"))
 
 
 def load_rewrites(gold):
@@ -186,7 +194,7 @@ def cmd_run(args):
                 "run_date": args.run_date, "date_filter": True, "pit_query": args.pit_query,
                 "include_expired": args.include_expired, "agent_model": "none yet (Claude Code session)", "agent_effort": "n/a",
                 "judge_model": "none yet (Claude Code session)", "arms": usable, "max_search_calls": 1, "top_k": R.TOP_K}
-    s_arms = [a for a in usable if not is_research_arm(usable[a])]
+    s_arms = [a for a in usable if not is_research_arm(usable[a]) and not is_baseline_arm(usable[a])]
     r_arms = [a for a in usable if is_research_arm(usable[a])]
     r_rows = [r for r in rows if is_research(r)]
     jobs = [(r, a) for r in rows for a in s_arms] + [(r, a) for r in r_rows for a in r_arms]
@@ -224,7 +232,7 @@ def cmd_run(args):
         R.append_jsonl(path, rec, lock)
         return row["id"], arm, rec["error"]
 
-    s_jobs = [j for j in jobs if not is_research_arm(usable[j[1]])]
+    s_jobs = [j for j in jobs if not is_research_arm(usable[j[1]]) and not is_baseline_arm(usable[j[1]])]
     r_jobs = [j for j in jobs if is_research_arm(usable[j[1]])]
     total, n = len(jobs), 0
     # Research jobs mostly wait on the vendor (minutes each), so they get their own, wider pool and run alongside.
@@ -287,7 +295,7 @@ def _numbers(text):
 
 
 def numeric_fact_hit(fact, text):
-    """Number-aware match for the two numeric fact styles bench2 uses; None if the fact is neither style.
+    """Number-aware match for the two numeric fact styles the gold sets use; None if the fact is neither style.
     - "... (accept $21.0M to $35.0M)": some money amount in the text falls inside the accepted range.
     - "... rounding errors are allowed": every number in the fact (years left out) appears in the text within
       ±0.5%, allowing thousand/million scale differences. Numbers under 3 significant digits must match exactly."""
@@ -344,7 +352,8 @@ def chance_hits(rows_by_id, ok_by_id, ids):
 
 def retrieval_scorecard(meta, rows_by_id, recs):
     A = {(r["id"], r["arm"]): r for r in recs}
-    arms = [a for a in meta["arms"] if not is_research_arm(meta["arms"][a])]
+    arms = [a for a in meta["arms"] if not is_research_arm(meta["arms"][a]) and not is_baseline_arm(meta["arms"][a])]
+    recs = [r for r in recs if r["arm"] in arms or is_research_arm(meta["arms"].get(r["arm"], {}))]
     ids = sorted({r["id"] for r in recs}, key=lambda i: (rows_by_id[i]["team"], i))
     L = [f"# Retrieval scorecard: {meta['run_id']}", "",
          f"Questions: **{meta.get('gold', 'bench1')}** · split: **{meta['split']}** · rows: {len(ids)} · one search per question "
@@ -521,7 +530,7 @@ def write_outputs(run_dir, meta):
                                                             run_rel=run_rel), encoding="utf-8")
     errs = len(recs) - len(ok)
     print(f"Wrote {run_dir / 'retrieval_scorecard.md'} and {len(tasks)} handoff tasks in {hd} "
-          f"({len(new)} new pairs, {len(pending)} still to answer, {len(r_answers)} research answers pre-filled)"
+          f"({len(new)} new pairs, {len(pending)} still to answer, {len(r_answers)} research/baseline answers pre-filled)"
           + (f"; {errs} jobs errored and are left out" if errs else ""))
 
 
@@ -734,16 +743,122 @@ def cmd_rewrite_prompts(args):
     return 0
 
 
+# ─────────────────────────────── Claude native search baseline ───────────────────────────────
+BASELINE_ARM = "claude-websearch"
+BASELINE_INSTRUCTIONS = """# Claude Code task: Claude native search baseline (`{run_id}`)
+
+This collects search output for the reference arm `claude-websearch` (Claude's own web search). You are acting as a
+search API, not as an assistant: **don't answer the questions**. Answers are written later, by the same blinded
+session and instructions as for every vendor, from what you record here.
+
+`tasks.jsonl` holds {n} questions (opaque ids). For each line, in order:
+
+1. Call WebSearch once, with `mode: "standard"` and `query` set to the task's `query` **exactly as given**: no
+   rewording, no added or removed words, no domain filters.
+2. Record what the tool returned, copied as-is: every link (title and URL) and the text that came back with them.
+   Don't add anything of your own: no corrections, no summary, no knowledge, no other tools.
+
+**Append** one JSON object per line to `results.jsonl` (never rewrite earlier lines):
+`{{"task_id": "...", "query": "<exactly what you sent>", "links": [{{"title": "...", "url": "..."}}, ...], "text": "<the returned text, verbatim>"}}`
+
+Work in a fresh session that hasn't seen the gold files, `runs/` or any handoff folder. When every task has a line,
+tell the user to run:
+`.venv/bin/python scripts/retrieval_run.py add-baseline {run_rel}`
+"""
+
+
+class _NoDateFilter:
+    supports = {"to_date": False}
+
+
+def cmd_baseline_prompts(args):
+    run_dir = pathlib.Path(args.run_dir)
+    meta = json.loads((run_dir / "meta.json").read_text())
+    rows_by_id = _rows_by_id(meta)
+    ids = sorted({r["id"] for r in R.read_jsonl(run_dir / "retrieval.jsonl")})
+    bd = run_dir / "baseline"
+    bd.mkdir(exist_ok=True)
+    order = ids[:]
+    random.Random(f"{meta['run_id']}:baseline").shuffle(order)
+    key, tasks = {}, []
+    for n, rid in enumerate(order, 1):
+        row = rows_by_id[rid]
+        tid = f"C{n:03d}"
+        key[tid] = rid
+        # the same query text the vendor arms were sent (as-of sentence included on point-in-time rows)
+        tasks.append({"task_id": tid, "query": R.pit_query(row["query"], row, _NoDateFilter(), meta.get("pit_query", "all"))})
+    (bd / "_key.json").write_text(json.dumps(key, indent=1))
+    with open(bd / "tasks.jsonl", "w", encoding="utf-8") as f:
+        for t in tasks:
+            f.write(json.dumps(t, ensure_ascii=False) + "\n")
+    run_rel = run_dir.relative_to(ROOT) if run_dir.is_relative_to(ROOT) else run_dir
+    (bd / "INSTRUCTIONS.md").write_text(BASELINE_INSTRUCTIONS.format(run_id=meta["run_id"], n=len(tasks), run_rel=run_rel),
+                                        encoding="utf-8")
+    print(f"Wrote {len(tasks)} baseline tasks to {bd / 'tasks.jsonl'}; a fresh Claude Code session follows {bd / 'INSTRUCTIONS.md'}")
+    return 0
+
+
+def cmd_add_baseline(args):
+    """Turn the baseline session's recorded WebSearch output into ordinary search records for arm claude-websearch,
+    then rebuild the blinded handoff. From here it is answered and graded exactly like a vendor arm.
+
+    WebSearch returns links (title + URL, no snippets) plus text that Anthropic's search wrote from the pages. The
+    text becomes the first result (truncated like every vendor result), the links follow with no content. That text
+    is pre-synthesised, which vendor snippets are not: an advantage for this arm, noted in the scorecard."""
+    from search_backends import CONTENT_CHARS
+    run_dir = pathlib.Path(args.run_dir)
+    meta = json.loads((run_dir / "meta.json").read_text())
+    rows_by_id = _rows_by_id(meta)
+    bd = run_dir / "baseline"
+    key = json.loads((bd / "_key.json").read_text())
+    sent = {json.loads(l)["task_id"]: json.loads(l)["query"] for l in open(bd / "tasks.jsonl", encoding="utf-8") if l.strip()}
+    got = {}
+    for line in open(bd / "results.jsonl", encoding="utf-8"):
+        if line.strip():
+            o = json.loads(line)
+            got[o["task_id"]] = o
+    missing = sorted(set(key) - set(got))
+    if missing:
+        print(f"WARN  {len(missing)} baseline tasks have no results yet: {missing[:10]}")
+    path = run_dir / "retrieval.jsonl"
+    have = {(r["id"], r["arm"]) for r in R.read_jsonl(path)}
+    lock = threading.Lock()
+    n, reworded = 0, []
+    for tid, o in got.items():
+        rid = key[tid]
+        if (o.get("query") or "").strip() != sent[tid].strip():
+            reworded.append(tid)
+        if (rid, BASELINE_ARM) in have:
+            continue
+        results = ([{"url": None, "title": "WebSearch summary", "content": (o.get("text") or "")[:CONTENT_CHARS],
+                     "published_date": None, "last_updated": None}] if o.get("text") else [])
+        results += [{"url": x.get("url"), "title": x.get("title"), "content": "", "published_date": None, "last_updated": None}
+                    for x in (o.get("links") or [])][:R.TOP_K]
+        call = {"query": sent[tid], "sent_query": o.get("query"), "params": {}, "depth": None, "results": results,
+                "n_results": len(results), "unsupported": ["from_date", "to_date"] if rows_by_id[rid].get("point_in_time")
+                or rows_by_id[rid].get("window_from") else [], "fee_usd": None}
+        R.append_jsonl(path, {**_base_record(rows_by_id[rid], BASELINE_ARM), "date_filter": False, "error": None,
+                              "search_calls": [call], "n_search_calls": 1, "backend_opts": {}}, lock)
+        n += 1
+    if reworded:
+        print(f"WARN  {len(reworded)} baseline queries differ from the task query (the session reworded them): {reworded[:10]}")
+    meta["arms"][BASELINE_ARM] = {"backend": "claude-websearch", "baseline": True}
+    (run_dir / "meta.json").write_text(json.dumps(meta, indent=2))
+    print(f"Added {n} {BASELINE_ARM} search records to {path}")
+    write_outputs(run_dir, meta)
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="search every arm, no LLM; writes retrieval scorecard + Claude Code handoff")
-    r.add_argument("--gold", default="bench1", choices=list(R.GOLD_FILES), help="question set (ignored with --resume)")
+    r.add_argument("--gold", default="bench3", choices=list(R.GOLD_FILES), help="question set (ignored with --resume)")
     r.add_argument("--split", default="all", choices=["dev", "test", "all"])
     r.add_argument("--ids", nargs="*")
     r.add_argument("--arms", nargs="*", help=f"default: {' '.join(DEFAULT_ARMS)} (those with a key)")
     r.add_argument("--no-research", action="store_true", help="leave out the research arms")
-    r.add_argument("--tuned", help="JSON config for linkup-tuned (configs/linkup_tuned.json)")
+    r.add_argument("--tuned", help="JSON config for a linkup-tuned arm")
     r.add_argument("--run-date", default=dt.date.today().isoformat())
     r.add_argument("--pit-query", default="all", choices=R.PIT_QUERY_MODES)
     r.add_argument("--include-expired", action="store_true")
@@ -756,11 +871,16 @@ def main():
     i = sub.add_parser("ingest", help="merge handoff answers + grades into the standard scorecard")
     i.add_argument("run_dir")
     i.add_argument("--model", help="model the Claude Code session ran on, for the scorecard header")
+    b = sub.add_parser("baseline-prompts", help="write tasks for the Claude native search baseline (claude-websearch)")
+    b.add_argument("run_dir")
+    ab = sub.add_parser("add-baseline", help="fold the baseline session's answers into the run and rebuild the handoff")
+    ab.add_argument("run_dir")
     w = sub.add_parser("rewrite-prompts", help="write blind rewrite tasks for the linkup-rewritten arm")
-    w.add_argument("--gold", default="bench1", choices=list(R.GOLD_FILES))
+    w.add_argument("--gold", default="bench3", choices=list(R.GOLD_FILES))
     args = ap.parse_args()
     return {"run": cmd_run, "grade-prompts": cmd_grade_prompts, "ingest": cmd_ingest,
-            "rewrite-prompts": cmd_rewrite_prompts}[args.cmd](args)
+            "rewrite-prompts": cmd_rewrite_prompts, "baseline-prompts": cmd_baseline_prompts,
+            "add-baseline": cmd_add_baseline}[args.cmd](args)
 
 
 if __name__ == "__main__":

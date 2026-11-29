@@ -1,0 +1,2619 @@
+{
+ "_fetched": "2026-11-28T20:36:43+00:00",
+ "documents": [
+  {
+   "title": "Truth in Lending (Regulation Z)",
+   "type": "Rule",
+   "publication_date": "2026-11-30",
+   "effective_on": "2027-01-01",
+   "comments_close_on": null,
+   "citation": "91 FR 76963",
+   "document_number": "2026-24346",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    },
+    {
+     "raw_name": "Consumer Financial Protection Bureau",
+     "name": "Consumer Financial Protection Bureau",
+     "id": 573,
+     "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+     "parent_id": null,
+     "slug": "consumer-financial-protection-bureau"
+    }
+   ],
+   "action": "Final rules, official interpretations."
+  },
+  {
+   "title": "Consumer Leasing (Regulation M)",
+   "type": "Rule",
+   "publication_date": "2026-11-30",
+   "effective_on": "2027-01-01",
+   "comments_close_on": null,
+   "citation": "91 FR 76959",
+   "document_number": "2026-24345",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    },
+    {
+     "raw_name": "Consumer Financial Protection Bureau",
+     "name": "Consumer Financial Protection Bureau",
+     "id": 573,
+     "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+     "parent_id": null,
+     "slug": "consumer-financial-protection-bureau"
+    }
+   ],
+   "action": "Final rules and official interpretations."
+  },
+  {
+   "title": "Appraisals for Higher-Priced Mortgage Loans Exemption Threshold",
+   "type": "Rule",
+   "publication_date": "2026-11-30",
+   "effective_on": "2027-01-01",
+   "comments_close_on": null,
+   "citation": "91 FR 76955",
+   "document_number": "2026-24344",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of the Comptroller of the Currency",
+     "name": "Comptroller of the Currency",
+     "id": 80,
+     "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+     "parent_id": 497,
+     "slug": "comptroller-of-the-currency"
+    },
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    },
+    {
+     "raw_name": "Consumer Financial Protection Bureau",
+     "name": "Consumer Financial Protection Bureau",
+     "id": 573,
+     "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+     "parent_id": null,
+     "slug": "consumer-financial-protection-bureau"
+    }
+   ],
+   "action": "Final rules and official interpretations."
+  },
+  {
+   "title": "Data Reporting Requirements for Certain Event Contracts",
+   "type": "Rule",
+   "publication_date": "2026-11-30",
+   "effective_on": "2027-01-29",
+   "comments_close_on": null,
+   "citation": "91 FR 77290",
+   "document_number": "2026-24209",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means; Correction",
+   "type": "Rule",
+   "publication_date": "2026-11-27",
+   "effective_on": "2026-11-27",
+   "comments_close_on": null,
+   "citation": "91 FR 76633",
+   "document_number": "2026-24135",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24135/regulations-regarding-payment-of-tax-by-commercially-acceptable-means-correction",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Final rule; correction and correcting amendment."
+  },
+  {
+   "title": "Notification of Inflation Adjustments for Civil Money Penalties",
+   "type": "Rule",
+   "publication_date": "2026-11-24",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 75747",
+   "document_number": "2026-23851",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23851/notification-of-inflation-adjustments-for-civil-money-penalties",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of the Comptroller of the Currency",
+     "name": "Comptroller of the Currency",
+     "id": 80,
+     "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+     "parent_id": 497,
+     "slug": "comptroller-of-the-currency"
+    }
+   ],
+   "action": "Notification of monetary penalties 2026."
+  },
+  {
+   "title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+   "type": "Rule",
+   "publication_date": "2026-11-23",
+   "effective_on": "2027-01-22",
+   "comments_close_on": null,
+   "citation": "91 FR 75646",
+   "document_number": "2026-23777",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Wage and Hour Division",
+     "name": "Wage and Hour Division",
+     "id": 524,
+     "url": "https://www.federalregister.gov/agencies/wage-and-hour-division",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/524",
+     "parent_id": 271,
+     "slug": "wage-and-hour-division"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Automatic Enrollment Requirements Under Section 414A",
+   "type": "Rule",
+   "publication_date": "2026-11-18",
+   "effective_on": "2027-01-19",
+   "comments_close_on": null,
+   "citation": "91 FR 74090",
+   "document_number": "2026-23530",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23530/automatic-enrollment-requirements-under-section-414a",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Final regulations."
+  },
+  {
+   "title": "Income Taxes",
+   "type": "Rule",
+   "publication_date": "2026-11-18",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 74090",
+   "document_number": "2026-23514",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23514/income-taxes",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": null
+  },
+  {
+   "title": "Reserve Requirements of Depository Institutions",
+   "type": "Rule",
+   "publication_date": "2026-11-18",
+   "effective_on": "2026-12-18",
+   "comments_close_on": null,
+   "citation": "91 FR 74069",
+   "document_number": "2026-23453",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23453/reserve-requirements-of-depository-institutions",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Publication of Iran-Related Web General Licenses EE and FF",
+   "type": "Rule",
+   "publication_date": "2026-11-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 73140",
+   "document_number": "2026-23197",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23197/publication-of-iran-related-web-general-licenses-ee-and-ff",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 55F and 115D",
+   "type": "Rule",
+   "publication_date": "2026-11-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 73140",
+   "document_number": "2026-23196",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23196/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-55f-and",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of a Cuba Sanctions Regulations Web General License",
+   "type": "Rule",
+   "publication_date": "2026-11-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 73139",
+   "document_number": "2026-23195",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23195/publication-of-a-cuba-sanctions-regulations-web-general-license",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Publication of Iran-Related Web General License W",
+   "type": "Rule",
+   "publication_date": "2026-11-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 73142",
+   "document_number": "2026-23193",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23193/publication-of-iran-related-web-general-license-w",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Federal Reserve Bank Capital Stock",
+   "type": "Rule",
+   "publication_date": "2026-11-12",
+   "effective_on": "2026-12-14",
+   "comments_close_on": null,
+   "citation": "91 FR 72769",
+   "document_number": "2026-23060",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23060/federal-reserve-bank-capital-stock",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global",
+   "type": "Rule",
+   "publication_date": "2026-11-10",
+   "effective_on": "2026-12-10",
+   "comments_close_on": null,
+   "citation": "91 FR 72420",
+   "document_number": "2026-22962",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Order."
+  },
+  {
+   "title": "DCM Impartial Access Requirements",
+   "type": "Rule",
+   "publication_date": "2026-11-10",
+   "effective_on": "2026-11-10",
+   "comments_close_on": null,
+   "citation": "91 FR 72407",
+   "document_number": "2026-22863",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22863/dcm-impartial-access-requirements",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Interpretation."
+  },
+  {
+   "title": "Amendments to the \u201cSmall Business\u201d and \u201cSmall Organization\u201d Definitions for Investment Companies and Investment Advisers for Purposes of the Regulatory Flexibility Act",
+   "type": "Rule",
+   "publication_date": "2026-11-06",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 69955",
+   "document_number": "2026-22741",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22741/amendments-to-the-small-business-and-small-organization-definitions-for-investment-companies-and",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure",
+   "type": "Rule",
+   "publication_date": "2026-11-02",
+   "effective_on": "2027-01-04",
+   "comments_close_on": null,
+   "citation": "91 FR 69092",
+   "document_number": "2026-22306",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/02/2026-22306/improving-transparency-into-pharmacy-benefit-manager-fee-disclosure",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Employee Benefits Security Administration",
+     "name": "Employee Benefits Security Administration",
+     "id": 131,
+     "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
+     "parent_id": 271,
+     "slug": "employee-benefits-security-administration"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+   "type": "Rule",
+   "publication_date": "2026-10-23",
+   "effective_on": "2027-01-18",
+   "comments_close_on": null,
+   "citation": "91 FR 67000",
+   "document_number": "2026-21706",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of the Comptroller of the Currency",
+     "name": "Comptroller of the Currency",
+     "id": 80,
+     "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+     "parent_id": 497,
+     "slug": "comptroller-of-the-currency"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Further Definition of \u201cSwap\u201d To Exclude Casino-Style Gambling Products",
+   "type": "Rule",
+   "publication_date": "2026-10-19",
+   "effective_on": "2026-10-19",
+   "comments_close_on": "2026-11-18",
+   "citation": "91 FR 65969",
+   "document_number": "2026-21376",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21376/further-definition-of-swap-to-exclude-casino-style-gambling-products",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Interim final rule; request for comments."
+  },
+  {
+   "title": "Regulations Regarding Payment of Tax by Commercially Acceptable Means",
+   "type": "Rule",
+   "publication_date": "2026-10-19",
+   "effective_on": "2026-10-19",
+   "comments_close_on": null,
+   "citation": "91 FR 65980",
+   "document_number": "2026-21267",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21267/regulations-regarding-payment-of-tax-by-commercially-acceptable-means",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Non-Applicability of Section 357(c) to Consolidated Groups",
+   "type": "Rule",
+   "publication_date": "2026-10-16",
+   "effective_on": "2026-10-16",
+   "comments_close_on": null,
+   "citation": "91 FR 65683",
+   "document_number": "2026-21253",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/16/2026-21253/non-applicability-of-section-357c-to-consolidated-groups",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Final regulations."
+  },
+  {
+   "title": "Publication of an Iran-Related Determination",
+   "type": "Rule",
+   "publication_date": "2026-10-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 64758",
+   "document_number": "2026-20839",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20839/publication-of-an-iran-related-determination",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a determination."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General License 60",
+   "type": "Rule",
+   "publication_date": "2026-10-13",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 64758",
+   "document_number": "2026-20831",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20831/publication-of-venezuela-sanctions-regulations-web-general-license-60",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Adoption of Updated EDGAR Filer Manual",
+   "type": "Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": "2026-10-06",
+   "comments_close_on": null,
+   "citation": "91 FR 63476",
+   "document_number": "2026-20461",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20461/adoption-of-updated-edgar-filer-manual",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Transparency in Coverage",
+   "type": "Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": "2026-12-07",
+   "comments_close_on": null,
+   "citation": "91 FR 63748",
+   "document_number": "2026-20447",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20447/transparency-in-coverage",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    },
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Employee Benefits Security Administration",
+     "name": "Employee Benefits Security Administration",
+     "id": 131,
+     "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
+     "parent_id": 271,
+     "slug": "employee-benefits-security-administration"
+    },
+    {
+     "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+     "name": "Health and Human Services Department",
+     "id": 221,
+     "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+     "parent_id": null,
+     "slug": "health-and-human-services-department"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Federal Scholarship Tax Credit",
+   "type": "Rule",
+   "publication_date": "2026-10-02",
+   "effective_on": "2026-12-01",
+   "comments_close_on": null,
+   "citation": "91 FR 62655",
+   "document_number": "2026-20264",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20264/federal-scholarship-tax-credit",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Temporary regulations."
+  },
+  {
+   "title": "Commission Quorum Requirement",
+   "type": "Rule",
+   "publication_date": "2026-10-02",
+   "effective_on": "2026-10-02",
+   "comments_close_on": null,
+   "citation": "91 FR 62654",
+   "document_number": "2026-20262",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20262/commission-quorum-requirement",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Enhanced Transparency and Public Accountability of the Supervisory Stress Test Models and Scenarios; Modifications to the Capital Planning and Stress Capital Buffer Requirement Rule, Enhanced Prudential Standards Rule, and Regulation LL",
+   "type": "Rule",
+   "publication_date": "2026-10-02",
+   "effective_on": "2026-11-02",
+   "comments_close_on": null,
+   "citation": "91 FR 62870",
+   "document_number": "2026-20247",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20247/enhanced-transparency-and-public-accountability-of-the-supervisory-stress-test-models-and-scenarios",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule; amendments to policy statements."
+  },
+  {
+   "title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+   "type": "Rule",
+   "publication_date": "2026-10-02",
+   "effective_on": "2026-12-01",
+   "comments_close_on": null,
+   "citation": "91 FR 62636",
+   "document_number": "2026-20246",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20246/modifications-to-the-capital-plan-rule-and-stress-capital-buffer-requirement",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Regulation D: Reserve Requirements of Depository Institutions",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61687",
+   "document_number": "2026-20037",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20037/regulation-d-reserve-requirements-of-depository-institutions",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61686",
+   "document_number": "2026-20036",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20036/regulation-a-extensions-of-credit-by-federal-reserve-banks",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Trump Accounts",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61705",
+   "document_number": "2026-20026",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Temporary regulations."
+  },
+  {
+   "title": "Publication of Russian Harmful Foreign Activities Sanctions Regulations Web General Licenses 131E, 131F, and 131G",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61762",
+   "document_number": "2026-20014",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20014/publication-of-russian-harmful-foreign-activities-sanctions-regulations-web-general-licenses-131e",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General License 5W",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61771",
+   "document_number": "2026-20012",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20012/publication-of-venezuela-sanctions-regulations-web-general-license-5w",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Publication of Transnational Criminal Organizations Sanctions Regulations Web General License 2",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61763",
+   "document_number": "2026-20011",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20011/publication-of-transnational-criminal-organizations-sanctions-regulations-web-general-license-2",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Publication of Iran-Related Web General Licenses X and X1",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61758",
+   "document_number": "2026-20010",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20010/publication-of-iran-related-web-general-licenses-x-and-x1",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General Licenses 46D, 47B, 48C, 50C, 51C, 52B, 54B, and 61A",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61764",
+   "document_number": "2026-20009",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20009/publication-of-venezuela-sanctions-regulations-web-general-licenses-46d-47b-48c-50c-51c-52b-54b-and",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General Licenses 52, 53, 54, 55, 56, 57, and 58",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61771",
+   "document_number": "2026-20008",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20008/publication-of-venezuela-sanctions-regulations-web-general-licenses-52-53-54-55-56-57-and-58",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Removing Duplicative Penalties Information and Reorganizing Certain Parts",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61727",
+   "document_number": "2026-20007",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20007/removing-duplicative-penalties-information-and-reorganizing-certain-parts",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General Licenses 46C, 47A, 48B, 50B, 51B, 52A, and 54A",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61775",
+   "document_number": "2026-20006",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20006/publication-of-venezuela-sanctions-regulations-web-general-licenses-46c-47a-48b-50b-51b-52a-and-54a",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Iranian Transactions and Sanctions Regulations",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61759",
+   "document_number": "2026-19978",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-19978/iranian-transactions-and-sanctions-regulations",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Cuba Sanctions Regulations",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61748",
+   "document_number": "2026-19977",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-19977/cuba-sanctions-regulations",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Cuban Assets Control Regulations",
+   "type": "Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": "2026-09-30",
+   "comments_close_on": null,
+   "citation": "91 FR 61741",
+   "document_number": "2026-19973",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-19973/cuban-assets-control-regulations",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Sanctions Penalties Regulations",
+   "type": "Rule",
+   "publication_date": "2026-09-25",
+   "effective_on": "2026-09-25",
+   "comments_close_on": null,
+   "citation": "91 FR 60821",
+   "document_number": "2026-19678",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/25/2026-19678/sanctions-penalties-regulations",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Estate Tax Closing Letter User Fee Update",
+   "type": "Rule",
+   "publication_date": "2026-09-25",
+   "effective_on": "2026-10-26",
+   "comments_close_on": null,
+   "citation": "91 FR 60801",
+   "document_number": "2026-19666",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/25/2026-19666/estate-tax-closing-letter-user-fee-update",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Terrorism List Governments Sanctions Regulations",
+   "type": "Rule",
+   "publication_date": "2026-09-25",
+   "effective_on": "2026-09-25",
+   "comments_close_on": null,
+   "citation": "91 FR 60825",
+   "document_number": "2026-19657",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/25/2026-19657/terrorism-list-governments-sanctions-regulations",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Publication of Iran-Related Web General Licenses Y and Z",
+   "type": "Rule",
+   "publication_date": "2026-09-23",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 60304",
+   "document_number": "2026-19424",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/23/2026-19424/publication-of-iran-related-web-general-licenses-y-and-z",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of the Democratic Republic of the Congo Sanctions Regulations Web General License 2",
+   "type": "Rule",
+   "publication_date": "2026-09-23",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 60303",
+   "document_number": "2026-19423",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/23/2026-19423/publication-of-the-democratic-republic-of-the-congo-sanctions-regulations-web-general-license-2",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Publication of Venezuela Sanctions Regulations Web General Licenses 5X and 5Y",
+   "type": "Rule",
+   "publication_date": "2026-09-23",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 60304",
+   "document_number": "2026-19422",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/23/2026-19422/publication-of-venezuela-sanctions-regulations-web-general-licenses-5x-and-5y",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of web general licenses."
+  },
+  {
+   "title": "Publication of International Criminal Court-Related Sanctions Regulations Web General License 12",
+   "type": "Rule",
+   "publication_date": "2026-09-23",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 60303",
+   "document_number": "2026-19421",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/23/2026-19421/publication-of-international-criminal-court-related-sanctions-regulations-web-general-license-12",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of Foreign Assets Control",
+     "name": "Foreign Assets Control Office",
+     "id": 203,
+     "url": "https://www.federalregister.gov/agencies/foreign-assets-control-office",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/203",
+     "parent_id": 497,
+     "slug": "foreign-assets-control-office"
+    }
+   ],
+   "action": "Publication of a web general license."
+  },
+  {
+   "title": "Unsafe or Unsound Practices, Matters Requiring Attention; Correction",
+   "type": "Rule",
+   "publication_date": "2026-09-22",
+   "effective_on": "2026-11-02",
+   "comments_close_on": null,
+   "citation": "91 FR 59987",
+   "document_number": "2026-19312",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/22/2026-19312/unsafe-or-unsound-practices-matters-requiring-attention-correction",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Office of the Comptroller of the Currency",
+     "name": "Comptroller of the Currency",
+     "id": 80,
+     "url": "https://www.federalregister.gov/agencies/comptroller-of-the-currency",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/80",
+     "parent_id": 497,
+     "slug": "comptroller-of-the-currency"
+    },
+    {
+     "raw_name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+     "name": "Federal Deposit Insurance Corporation",
+     "id": 164,
+     "url": "https://www.federalregister.gov/agencies/federal-deposit-insurance-corporation",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/164",
+     "parent_id": null,
+     "slug": "federal-deposit-insurance-corporation"
+    }
+   ],
+   "action": "Final rule; correction."
+  },
+  {
+   "title": "Whistleblower Award Determination",
+   "type": "Rule",
+   "publication_date": "2026-09-16",
+   "effective_on": "2026-10-16",
+   "comments_close_on": null,
+   "citation": "91 FR 58576",
+   "document_number": "2026-19006",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/16/2026-19006/whistleblower-award-determination",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Final rule."
+  },
+  {
+   "title": "Restructuring the Governance and Funding Model of the Consolidated Audit Trail",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-24",
+   "effective_on": "2026-11-24",
+   "comments_close_on": "2027-01-25",
+   "citation": "91 FR 76034",
+   "document_number": "2026-23951",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-24",
+   "effective_on": null,
+   "comments_close_on": "2027-01-25",
+   "citation": "91 FR 75986",
+   "document_number": "2026-23936",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Employee Benefits Security Administration",
+     "name": "Employee Benefits Security Administration",
+     "id": 131,
+     "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
+     "parent_id": 271,
+     "slug": "employee-benefits-security-administration"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Customer Due Diligence Requirements for Covered Financial Institutions",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-19",
+   "effective_on": null,
+   "comments_close_on": "2027-01-19",
+   "citation": "91 FR 74514",
+   "document_number": "2026-23614",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23614/customer-due-diligence-requirements-for-covered-financial-institutions",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Executive Compensation Disclosure Reform",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-19",
+   "effective_on": null,
+   "comments_close_on": "2027-01-19",
+   "citation": "91 FR 75002",
+   "document_number": "2026-23555",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Racial Nondiscrimination in Private Schools; Hearing",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-18",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 74132",
+   "document_number": "2026-23533",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23533/racial-nondiscrimination-in-private-schools-hearing",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking; notice of additional date for public hearing."
+  },
+  {
+   "title": "Proposed QPAM Re-Eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-18",
+   "effective_on": null,
+   "comments_close_on": "2027-01-19",
+   "citation": "91 FR 74434",
+   "document_number": "2026-23465",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23465/proposed-qpam-re-eligibility-options-after-disqualification-qroad-class-prohibited-transaction",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Employee Benefits Security Administration",
+     "name": "Employee Benefits Security Administration",
+     "id": 131,
+     "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
+     "parent_id": 271,
+     "slug": "employee-benefits-security-administration"
+    }
+   ],
+   "action": "Notice of proposed class prohibited transaction exemption."
+  },
+  {
+   "title": "Federal Scholarship Tax Credit; Hearing",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-12",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 72837",
+   "document_number": "2026-23032",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23032/federal-scholarship-tax-credit-hearing",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notification of change to telephonic-only public hearing on a proposed rulemaking."
+  },
+  {
+   "title": "Information Reporting Regarding Qualified Opportunity Zones and Updated Qualified Opportunity Fund Certification and Decertification Procedures; Correction",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-10",
+   "effective_on": null,
+   "comments_close_on": "2026-10-26",
+   "citation": "91 FR 72493",
+   "document_number": "2026-22859",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22859/information-reporting-regarding-qualified-opportunity-zones-and-updated-qualified-opportunity-fund",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking and notice of public hearing; correction."
+  },
+  {
+   "title": "Threshold for the Requirement To Collect, Retain, and Transmit Information on Funds Transfers and Transmittals of Funds That Begin or End Outside the United States, and Clarification of the Requirement To Collect, Retain, and Transmit Information on Transactions Involving Convertible Virtual Currencies and Digital Assets With Legal Tender Status; Withdrawal",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-09",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 70824",
+   "document_number": "2026-22809",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22809/threshold-for-the-requirement-to-collect-retain-and-transmit-information-on-funds-transfers-and",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Proposed rule; withdrawal."
+  },
+  {
+   "title": "Guidance on Eligible Investments for Trump Accounts; Hearing",
+   "type": "Proposed Rule",
+   "publication_date": "2026-11-04",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 69522",
+   "document_number": "2026-22506",
+   "html_url": "https://www.federalregister.gov/documents/2026/11/04/2026-22506/guidance-on-eligible-investments-for-trump-accounts-hearing",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking; notice of hearing."
+  },
+  {
+   "title": "List of Rules To Be Reviewed Pursuant to the Regulatory Flexibility Act",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-23",
+   "effective_on": null,
+   "comments_close_on": "2026-11-23",
+   "citation": "91 FR 66795",
+   "document_number": "2026-21657",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21657/list-of-rules-to-be-reviewed-pursuant-to-the-regulatory-flexibility-act",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Publication of list of rules scheduled for review."
+  },
+  {
+   "title": "Guidance Under Section 355 Concerning Device and Active Trade or Business; Partial Withdrawal",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-21",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 66540",
+   "document_number": "2026-21568",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/21/2026-21568/guidance-under-section-355-concerning-device-and-active-trade-or-business-partial-withdrawal",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Partial withdrawal of notice of proposed rulemaking."
+  },
+  {
+   "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-20",
+   "effective_on": "2026-10-05",
+   "comments_close_on": "2026-12-04",
+   "citation": "91 FR 66293",
+   "document_number": "C1-2026-20360",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/20/C1-2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": null
+  },
+  {
+   "title": "Further Definition of \u201cSwap\u201d-Inclusions",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-19",
+   "effective_on": null,
+   "comments_close_on": "2026-11-18",
+   "citation": "91 FR 66022",
+   "document_number": "2026-21377",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21377/further-definition-of-swap-inclusions",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Notice of proposed rulemaking."
+  },
+  {
+   "title": "Premium Tax Credit",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-15",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 65494",
+   "document_number": "2026-21056",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking and notice of public hearing."
+  },
+  {
+   "title": "Investment Company Cross Trading",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-15",
+   "effective_on": "2026-10-15",
+   "comments_close_on": "2026-12-14",
+   "citation": "91 FR 65622",
+   "document_number": "2026-21037",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/15/2026-21037/investment-company-cross-trading",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-13",
+   "effective_on": null,
+   "comments_close_on": "2026-12-14",
+   "citation": "91 FR 64811",
+   "document_number": "2026-20888",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/13/2026-20888/regulation-crypto-asset-transactions-and-regulation-crypto-asset-markets",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Advanced notice of proposed rulemaking."
+  },
+  {
+   "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits; Hearing Cancellation",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-09",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 64631",
+   "document_number": "2026-20790",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/09/2026-20790/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Cancellation of a notice of public hearing on a proposed rulemaking."
+  },
+  {
+   "title": "Statements of General Policy or Interpretation Not Directly Related to Regulations; Withdrawal of Proposed Rule",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-07",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 64129",
+   "document_number": "2026-20523",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20523/statements-of-general-policy-or-interpretation-not-directly-related-to-regulations-withdrawal-of",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF LABOR",
+     "name": "Labor Department",
+     "id": 271,
+     "url": "https://www.federalregister.gov/agencies/labor-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+     "parent_id": null,
+     "slug": "labor-department"
+    },
+    {
+     "raw_name": "Wage and Hour Division",
+     "name": "Wage and Hour Division",
+     "id": 524,
+     "url": "https://www.federalregister.gov/agencies/wage-and-hour-division",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/524",
+     "parent_id": 271,
+     "slug": "wage-and-hour-division"
+    }
+   ],
+   "action": "Withdrawal of proposed rule."
+  },
+  {
+   "title": "Loans to Executive Officers, Directors, and Principal Shareholders of Member Banks: Bank Holding Companies",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-07",
+   "effective_on": "2026-08-04",
+   "comments_close_on": "2026-11-04",
+   "citation": "91 FR 64121",
+   "document_number": "2026-20509",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20509/loans-to-executive-officers-directors-and-principal-shareholders-of-member-banks-bank-holding",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Notice of proposed rulemaking; extension of comment period."
+  },
+  {
+   "title": "Investment Adviser Performance-Based Compensation Modernization",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": "2026-10-06",
+   "comments_close_on": "2026-12-07",
+   "citation": "91 FR 63676",
+   "document_number": "2026-20474",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20474/investment-adviser-performance-based-compensation-modernization",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Adviser and Regulated Fund Custody Rules; Crypto Custody Rules",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": "2026-10-06",
+   "comments_close_on": "2026-12-07",
+   "citation": "91 FR 63870",
+   "document_number": "2026-20466",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20466/adviser-and-regulated-fund-custody-rules-crypto-custody-rules",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Requirements for Certain Transactions Involving Convertible Virtual Currency or Digital Assets; Withdrawal",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 63514",
+   "document_number": "2026-20430",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20430/requirements-for-certain-transactions-involving-convertible-virtual-currency-or-digital-assets",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Proposed rule; withdrawal."
+  },
+  {
+   "title": "Proposal of Special Measure Regarding Convertible Virtual Currency Mixing, as a Class of Transactions of Primary Money Laundering Concern; Withdrawal",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-06",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 63513",
+   "document_number": "2026-20429",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/06/2026-20429/proposal-of-special-measure-regarding-convertible-virtual-currency-mixing-as-a-class-of-transactions",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Withdrawal of finding and notice of proposed rulemaking."
+  },
+  {
+   "title": "Proposal of Special Measure Prohibiting the Transmittal of Funds Regarding Transactions Involving the A7 Network's Sub-Agents",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-05",
+   "effective_on": null,
+   "comments_close_on": "2026-11-04",
+   "citation": "91 FR 63208",
+   "document_number": "2026-20371",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20371/proposal-of-special-measure-prohibiting-the-transmittal-of-funds-regarding-transactions-involving",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Financial Crimes Enforcement Network",
+     "name": "Financial Crimes Enforcement Network",
+     "id": 194,
+     "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+     "parent_id": 497,
+     "slug": "financial-crimes-enforcement-network"
+    }
+   ],
+   "action": "Notice of proposed rulemaking."
+  },
+  {
+   "title": "Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-05",
+   "effective_on": null,
+   "comments_close_on": "2026-12-04",
+   "citation": "91 FR 63388",
+   "document_number": "2026-20360",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Federal Scholarship Tax Credit",
+   "type": "Proposed Rule",
+   "publication_date": "2026-10-02",
+   "effective_on": null,
+   "comments_close_on": "2026-12-01",
+   "citation": "91 FR 62818",
+   "document_number": "2026-20277",
+   "html_url": "https://www.federalregister.gov/documents/2026/10/02/2026-20277/federal-scholarship-tax-credit",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking and public hearing."
+  },
+  {
+   "title": "Trump Accounts",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61812",
+   "document_number": "2026-20027",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20027/trump-accounts",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking and withdrawal of proposed rulemaking."
+  },
+  {
+   "title": "Employer Contributions to Trump Accounts and Nondiscrimination Rules for Dependent Care Assistance Programs; Hearing",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-30",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61817",
+   "document_number": "2026-20021",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20021/employer-contributions-to-trump-accounts-and-nondiscrimination-rules-for-dependent-care-assistance",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notification of change to telephonic-only public hearing on a proposed rulemaking."
+  },
+  {
+   "title": "Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-29",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61346",
+   "document_number": "2026-19899",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Notice of proposed rulemaking."
+  },
+  {
+   "title": "Election To Pay in Installments Tax on Gain From Certain Farmland Property",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-29",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61367",
+   "document_number": "2026-19888",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19888/election-to-pay-in-installments-tax-on-gain-from-certain-farmland-property",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking."
+  },
+  {
+   "title": "Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-29",
+   "effective_on": null,
+   "comments_close_on": "2026-11-30",
+   "citation": "91 FR 61580",
+   "document_number": "2026-19860",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
+   "agencies": [
+    {
+     "raw_name": "FEDERAL RESERVE SYSTEM",
+     "name": "Federal Reserve System",
+     "id": 188,
+     "url": "https://www.federalregister.gov/agencies/federal-reserve-system",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/188",
+     "parent_id": null,
+     "slug": "federal-reserve-system"
+    }
+   ],
+   "action": "Notice of proposed rulemaking."
+  },
+  {
+   "title": "Information Reporting Regarding Qualified Opportunity Zones and Updated Qualified Opportunity Fund Certification and Decertification Procedures",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-28",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 61175",
+   "document_number": "C1-2026-18574",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/28/C1-2026-18574/information-reporting-regarding-qualified-opportunity-zones-and-updated-qualified-opportunity-fund",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": null
+  },
+  {
+   "title": "Privacy Act Regulations",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-21",
+   "effective_on": "2026-05-06",
+   "comments_close_on": "2026-10-01",
+   "citation": "91 FR 59711",
+   "document_number": "2026-19290",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/21/2026-19290/privacy-act-regulations",
+   "agencies": [
+    {
+     "raw_name": "COMMODITY FUTURES TRADING COMMISSION",
+     "name": "Commodity Futures Trading Commission",
+     "id": 77,
+     "url": "https://www.federalregister.gov/agencies/commodity-futures-trading-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/77",
+     "parent_id": null,
+     "slug": "commodity-futures-trading-commission"
+    }
+   ],
+   "action": "Reopening of comment period."
+  },
+  {
+   "title": "Rescission of Rule 14a-8's Federal Regulation of Shareholder Proposals and Amendments to Rule 14a-4",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-21",
+   "effective_on": "2026-09-21",
+   "comments_close_on": "2026-11-20",
+   "citation": "91 FR 59904",
+   "document_number": "2026-19260",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/21/2026-19260/rescission-of-rule-14a-8s-federal-regulation-of-shareholder-proposals-and-amendments-to-rule-14a-4",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Proxy Solicitation Modernization",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-21",
+   "effective_on": "2026-09-21",
+   "comments_close_on": "2026-11-20",
+   "citation": "91 FR 59852",
+   "document_number": "2026-19259",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/21/2026-19259/proxy-solicitation-modernization",
+   "agencies": [
+    {
+     "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+     "name": "Securities and Exchange Commission",
+     "id": 466,
+     "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+     "parent_id": null,
+     "slug": "securities-and-exchange-commission"
+    }
+   ],
+   "action": "Proposed rule."
+  },
+  {
+   "title": "Racial Nondiscrimination in Private Schools; Hearing",
+   "type": "Proposed Rule",
+   "publication_date": "2026-09-16",
+   "effective_on": null,
+   "comments_close_on": null,
+   "citation": "91 FR 58615",
+   "document_number": "2026-19013",
+   "html_url": "https://www.federalregister.gov/documents/2026/09/16/2026-19013/racial-nondiscrimination-in-private-schools-hearing",
+   "agencies": [
+    {
+     "raw_name": "DEPARTMENT OF THE TREASURY",
+     "name": "Treasury Department",
+     "id": 497,
+     "url": "https://www.federalregister.gov/agencies/treasury-department",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+     "parent_id": null,
+     "slug": "treasury-department"
+    },
+    {
+     "raw_name": "Internal Revenue Service",
+     "name": "Internal Revenue Service",
+     "id": 254,
+     "url": "https://www.federalregister.gov/agencies/internal-revenue-service",
+     "json_url": "https://www.federalregister.gov/api/v1/agencies/254",
+     "parent_id": 497,
+     "slug": "internal-revenue-service"
+    }
+   ],
+   "action": "Notice of proposed rulemaking; notice of hearing."
+  }
+ ]
+}

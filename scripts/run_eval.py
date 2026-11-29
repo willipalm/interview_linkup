@@ -4,7 +4,6 @@
     .venv/bin/python scripts/run_eval.py --ping                 # check keys: 1 search per backend, no LLM
     .venv/bin/python scripts/run_eval.py --dry-run              # show the plan, no calls
     .venv/bin/python scripts/run_eval.py                        # dev split, all arms with a key
-    .venv/bin/python scripts/run_eval.py --tuned configs/linkup_tuned.json   # adds the linkup-tuned arm
     .venv/bin/python scripts/run_eval.py --resume runs/<run_id> --arms linkup-native  # add an arm to an existing run
     .venv/bin/python scripts/run_eval.py --resume runs/<run_id> # finish an interrupted run
     .venv/bin/python scripts/run_eval.py --rejudge runs/<run_id>  # re-grade saved answers (after a rubric fix)
@@ -41,7 +40,7 @@ from search_backends import BACKENDS, SearchError  # noqa: E402
 
 # ─────────────────────────────── config ───────────────────────────────
 AGENT_MODEL = "claude-sonnet-5-5"
-JUDGE_MODEL = "claude-opus-5-5"  # different model from the agent; same family (see EVAL_DESIGN §3)
+JUDGE_MODEL = "claude-opus-5-5"  # different model from the agent; same family (see old_experiments/docs/EVAL_DESIGN.md §3)
 PRICES = {  # $ per 1M tokens, Anthropic first-party: input, output, cache write (5-min, 1.25x input), cache read
     "claude-sonnet-5-5": {"in": 2.00, "out": 10.00, "cache_write": 2.50, "cache_read": 0.10},
     "claude-opus-5-5": {"in": 4.00, "out": 20.00, "cache_write": 5.00, "cache_read": 0.20},
@@ -199,6 +198,11 @@ def search_params(row, arm_cfg, use_date_filter):
     p["prioritize"] = team_cfg.get("prioritize_domains") or None
     if use_date_filter and row.get("point_in_time"):
         p["to_date"] = row["point_in_time"]
+    # bench3 monitoring rows: the user's question names a date range ("between Nov 18 and Nov 20"), which the
+    # assistant would pass as the search's date filters. Same range for every vendor; unsupported bounds are recorded.
+    if use_date_filter and row.get("window_from"):
+        p["from_date"] = row["window_from"]
+        p["to_date"] = row.get("window_to") or p["to_date"]
     return p
 
 
@@ -548,7 +552,7 @@ REVIEW_COLS = ["why_selected", "id", "arm", "team", "pattern", "trap", "as_of", 
 
 
 def write_review_csv(run_dir, rows_by_id, recs, judgments, n_random=20, seed=20261123):
-    """EVAL_DESIGN §3 audit: every question where arms disagree, plus 20 random other judgments."""
+    """Judge audit: every question where arms disagree, plus 20 random other judgments."""
     import csv
     import random
     J = {(j["id"], j["arm"]): j for j in judgments}
@@ -576,7 +580,7 @@ def write_review_csv(run_dir, rows_by_id, recs, judgments, n_random=20, seed=202
 
 
 def audit(run_dir):
-    """Compare filled-in human_grade against the judge (EVAL_DESIGN §3: > 2 disagreements -> fix rubric, regrade)."""
+    """Compare filled-in human_grade against the judge (> 2 disagreements -> fix rubric, regrade)."""
     import csv
     path = run_dir / "human_review.csv"
     rows = list(csv.DictReader(open(path, encoding="utf-8")))
@@ -600,11 +604,12 @@ def audit(run_dir):
 
 
 # ─────────────────────────────── main ───────────────────────────────
-GOLD_FILES = {"bench1": ROOT / "gold" / "gold_set.jsonl",            # fund queries written for this eval
-              "bench2": ROOT / "gold" / "bench2" / "bench2_set.jsonl"}  # public benchmarks + 8-K exec changes
+GOLD_FILES = {"bench3": ROOT / "gold" / "bench3" / "bench3_set.jsonl"}  # gold from primary-source data, by slice
 
 
-def load_rows(split, ids, run_date, include_expired, gold="bench1"):
+def load_rows(split, ids, run_date, include_expired, gold="bench3"):
+    if gold not in GOLD_FILES:
+        sys.exit(f"{gold} is archived in old_experiments/; check out commit 7232e58 to rerun it")
     rows = [json.loads(l) for l in open(GOLD_FILES[gold], encoding="utf-8") if l.strip()]
     if ids:
         rows = [r for r in rows if r["id"] in ids]
@@ -631,11 +636,11 @@ def read_jsonl(path):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--split", default="dev", choices=["dev", "test", "all"])
+    ap.add_argument("--split", default="all", choices=["dev", "test", "all"])
     ap.add_argument("--ids", nargs="*", help="run only these gold ids")
     ap.add_argument("--arms", nargs="*", help=f"subset of arms (default: all with keys); with --resume, arms to ADD to that run. "
                     f"Known: {', '.join(ARMS)}, linkup-native, linkup-tuned")
-    ap.add_argument("--tuned", help="JSON config for the linkup-tuned arm (see configs/linkup_tuned.json)")
+    ap.add_argument("--tuned", help="JSON config for a linkup-tuned arm (archived example: old_experiments/configs/linkup_tuned.json)")
     ap.add_argument("--run-date", default=dt.date.today().isoformat(), help="the agent's 'today' for normal rows")
     ap.add_argument("--no-date-filter", action="store_true", help="point-in-time rows: prompt date only, no upper date bound")
     ap.add_argument("--pit-query", default="all", choices=PIT_QUERY_MODES,
@@ -657,7 +662,7 @@ def main():
     if args.report:
         run_dir = pathlib.Path(args.report)
         meta = json.loads((run_dir / "meta.json").read_text())
-        rows, _ = load_rows("all", None, meta["run_date"], True)
+        rows, _ = load_rows("all", None, meta["run_date"], True, gold=meta.get("gold", "bench1"))
         rows_by_id = {r["id"]: r for r in rows}
         recs, judgments = read_jsonl(run_dir / "agent.jsonl"), read_jsonl(run_dir / "judgments.jsonl")
         (run_dir / "scorecard.md").write_text(scorecard(rows_by_id, recs, judgments, list(meta["arms"]), meta), encoding="utf-8")
@@ -708,7 +713,7 @@ def main():
     if args.rejudge:
         run_dir = pathlib.Path(args.rejudge)
         meta = json.loads((run_dir / "meta.json").read_text())
-        rows, _ = load_rows("all", None, meta["run_date"], True)
+        rows, _ = load_rows("all", None, meta["run_date"], True, gold=meta.get("gold", "bench1"))
     elif args.resume:
         run_dir = pathlib.Path(args.resume)
         meta = json.loads((run_dir / "meta.json").read_text())

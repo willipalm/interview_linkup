@@ -1,0 +1,45 @@
+{
+ "_about": "Officer-change 8-Ks (SEC Item 5.02) behind the as-of officer rows. Candidates were found with EDGAR full-text search and read on 2026-11-24 for an earlier experiment (old_experiments/); copied here so bench3 stands alone.",
+ "events": [
+  {
+   "key": "GT-CEO",
+   "company": "The Goodyear Tire & Rubber Company",
+   "ticker": "GT",
+   "role": "CEO",
+   "source": "https://www.sec.gov/Archives/edgar/data/42582/000162828026071879/finalleadershiptransitionr.htm",
+   "quote": "Mark Stewart will step down as chief executive officer and president"
+  },
+  {
+   "key": "CCO-CEO",
+   "company": "Clear Channel Outdoor Holdings, Inc.",
+   "ticker": "CCO",
+   "role": "CEO",
+   "source": "https://www.sec.gov/Archives/edgar/data/1334978/000121390026109385/ea030842201ex99-1.htm",
+   "quote": "Wade Davis has become Chief Executive Officer of the Company, succeeding Scott Wells"
+  },
+  {
+   "key": "BLCO-CEO",
+   "company": "Bausch + Lomb Corporation",
+   "ticker": "BLCO",
+   "role": "CEO",
+   "source": "https://www.sec.gov/Archives/edgar/data/1860742/000095010326015460/dp254863_8k.htm",
+   "quote": "Thomas J. Appio, who is currently Chairman of the Board, was appointed to serve as the interim Chief Executive Officer"
+  },
+  {
+   "key": "SMCI-CFO",
+   "company": "Super Micro Computer, Inc.",
+   "ticker": "SMCI",
+   "role": "CFO",
+   "source": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000024/smci-20261014.htm",
+   "quote": "appointed Mark Long as Chief Financial Officer of the Company, effective immediately"
+  },
+  {
+   "key": "SRE-CFO",
+   "company": "Sempra",
+   "ticker": "SRE",
+   "role": "CFO",
+   "source": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000057/sempra-20261112.htm",
+   "quote": "Mr. Bird will assume the Chief Financial Officer role from Karen L. Sedgwick"
+  }
+ ]
+}
