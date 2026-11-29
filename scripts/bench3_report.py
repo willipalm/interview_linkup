@@ -74,15 +74,23 @@ def main(run_dir):
         fs = [R.call_fee(c, backend) for c in rec["search_calls"]]
         return None if any(f is None for f in fs) else sum(fs)
 
-    L = [f"# bench3 report: {meta['run_id']}", "",
+    assistant = meta.get("mode") == "assistant"
+    if assistant:
+        L = [f"# bench3 report, assistant mode: {meta['run_id']}", "",
+             f"{len(ids)} questions (two-document, date-window and long-source only) · run date {meta['run_date']} · answers and grades by "
+             f"`{meta.get('judge_model')}` · Claude writes its own queries, up to {meta['max_search_calls']} searches per question. Vendors are "
+             "hidden from the answering sessions and from the grader. `claude-assistant` uses Claude's own WebSearch, so only its grading is blind.", "",
+             "No predictions were made for this run. With this few questions only a large gap means anything.", ""]
+    else:
+        L = [f"# bench3 report: {meta['run_id']}", "",
          f"{len(ids)} questions · run date {meta['run_date']} · answers and grades by `{meta.get('judge_model')}` (blinded) · "
          "one search per question and arm; the as-of date and any date window go to each vendor's own date filters.", "",
          f"`{REC}` = linkup-deep on two-document questions, linkup-standard elsewhere (scored from the same calls, no extra spend). "
          "`claude-websearch` = a Claude Code session with one WebSearch call per question, graded blind with the others.", ""]
 
     # summary
-    L += ["## Summary", "", "| Arm | Correct | Incorrect | Not attempted | Leaked (as-of rows) | p50 search ms | Search $ / q | $ / correct |",
-          "|---|---|---|---|---|---|---|---|"]
+    L += ["## Summary", "", "| Arm | Correct | Incorrect | Not attempted | Leaked (as-of rows) | p50 search ms | Search $ / q | $ / correct | Searches / q |",
+          "|---|---|---|---|---|---|---|---|---|"]
     for a in arms:
         gs = [g(i, a) for i in ids if (i, a) in J]
         if not gs:
@@ -95,11 +103,12 @@ def main(run_dir):
         ok = gs.count("CORRECT")
         L.append(f"| {a} | **{ok}/{len(gs)}** | {gs.count('INCORRECT')} | {gs.count('NOT_ATTEMPTED')} | {leaks} | "
                  f"{R.pct(lat, .5) if lat else '—'} | {(f'{sum(fees) / len(recs):.3f}' if priced else '—')} | "
-                 f"{((f'{sum(fees) / ok:.4f}' if ok else '∞') if priced else '—')} |")
+                 f"{((f'{sum(fees) / ok:.4f}' if ok else '∞') if priced else '—')} | "
+                 f"{statistics.mean(r['n_search_calls'] for r in recs):.1f} |")
     L.append("")
 
     # slices with hypotheses
-    L += ["## By slice (pre-registered)", "", "| Slice | " + " | ".join(arms) + " |", "|---|" + "---|" * len(arms)]
+    L += ["## By slice" + ("" if assistant else " (pre-registered)"), "", "| Slice | " + " | ".join(arms) + " |", "|---|" + "---|" * len(arms)]
     for s, label, _ in SLICES:
         kid = [i for i in ids if rows[i]["slice"] == s]
         if not kid:
@@ -109,8 +118,9 @@ def main(run_dir):
             c, w = sum(g(i, a) == "CORRECT" for i in kid), sum(g(i, a) == "INCORRECT" for i in kid)
             cells.append(f"{c}/{len(kid)}" + (f" ({w}✗)" if w else ""))
         L.append(f"| {label} (n={len(kid)}) | " + " | ".join(cells) + " |")
-    L += ["", "Cells: correct/n, (k✗) = answers graded INCORRECT (a confident wrong answer is worse than a miss).", "",
-          "Hypotheses, written before the run (docs/BENCH3.md):", ""] + [f"- {h}" for _, _, h in SLICES] + [""]
+    L += ["", "Cells: correct/n, (k✗) = answers graded INCORRECT (a confident wrong answer is worse than a miss).", ""]
+    if not assistant:
+        L += ["Hypotheses, written before the run (docs/BENCH3.md):", ""] + [f"- {h}" for _, _, h in SLICES] + [""]
 
     L += ["## By team", "", "| Team | " + " | ".join(arms) + " |", "|---|" + "---|" * len(arms)]
     for t in TEAMS:
@@ -145,17 +155,18 @@ def main(run_dir):
     for i in ids:
         L.append(f"| {i} | {rows[i]['slice']} | {rows[i]['team']} | " + " | ".join(mark.get(g(i, a), "—") for a in arms) + " |")
     L.append("")
-    if REC in arms:
-        loss = [(i, y) for i in ids for y in others if g(i, y) == "CORRECT" and g(i, REC) != "CORRECT"]
+    if REC in arms or (assistant and linkups):
+        lead = REC if REC in arms else linkups[0]
+        loss = [(i, y) for i in ids for y in others if g(i, y) == "CORRECT" and g(i, lead) != "CORRECT"]
         if loss:
-            L += [f"## Where {REC} loses (another arm got it right)", "",
+            L += [f"## Where {lead} loses (another arm got it right)", "",
                   "Root-cause each (retrieval miss, stale index, date filter, wrong entity, answer synthesis) and send to Linkup engineering.", ""]
             seen = set()
             for i, y in loss:
                 if i in seen:
                     continue
                 seen.add(i)
-                j = J.get((i, REC)) or {}
+                j = J.get((i, lead)) or {}
                 L.append(f"- **{i}** ({rows[i]['slice']}; right on {', '.join(z for z in others if g(i, z) == 'CORRECT')}): "
                          f"{j.get('reason', '')} Missing: {', '.join(j.get('missing_facts') or ['—'])}")
             L.append("")

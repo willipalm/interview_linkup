@@ -64,7 +64,8 @@ enough on its own. There are three layers of checking:
    - every revenue figure and its filing date (SEC XBRL);
    - every KEV date and deadline, and every NVD score and the description phrase the answer relies on;
    - every GitHub tag and release date;
-   - every Federal Register date (comment deadline, effective date, publication date);
+   - every Federal Register comment deadline and effective date, and that date-window documents fall in their range
+     (other publication dates and citations were only checked in the audit below);
    - the complete membership of each date-window list;
    - a verbatim phrase from each 8-K;
    - for the as-of officer rows: that the outgoing officer is named in the 8-K, and that the 8-K was filed after the
@@ -89,6 +90,8 @@ enough on its own. There are three layers of checking:
 
    **Status (2026-11-28):** all 15 rows (the 12 sampled plus the 3 `deep_doc` rows) were checked by the
    user, who reported them correct. The method and sources used weren't recorded.
+   On 2026-11-29 the user also checked the dates in `INV-B3-WIN-BK` (not one of the 15; its gold changed in the wording
+   review) and reported them correct.
 
 Layer 1 can't tell whether a question is ambiguous: the Home Depot row passed every value check. Layers 2 and 3 are
 for that.
@@ -106,8 +109,31 @@ for that.
 | `claude-websearch` | Baseline, not a vendor: one Anthropic WebSearch call per question, with the question text exactly as typed. Its output is answered and graded like any vendor's results. | not priced |
 
 `linkup-recommended` lets the row's slice pick the depth, so it's the best case of that routing rule. In production
-the assistant picks depth per query (see the setup guide). Assistant mode (multiple searches per question, with the
-agent choosing parameters) is a separate, optional run.
+the assistant picks depth per query (see the setup guide).
+
+## Assistant mode (added 2026-11-29, before any bench3 results)
+
+The single-search run sends each question as typed, once, which isolates the search engine. The fund's assistant will
+rewrite queries and search again, so a second run measures that.
+
+- **Questions:** all 26 `multi_hop`, `window` and `deep_doc` rows, where more than one search is most likely to matter.
+  Chosen by slice before any bench3 results. No predictions.
+- **Arms:** `linkup-assistant`, `perplexity-assistant`, `parallel-assistant`, and `claude-assistant` (Claude's own WebSearch).
+- **Same tool for every vendor:** a query, optional start and end dates, up to 6 searches, and at most one `--thorough`
+  search per question. `--thorough` is Linkup depth `deep`; Perplexity and Parallel have no such option in this harness,
+  so it changes nothing for them.
+- **No learning across vendors:** three answering sessions, each with every question once and the vendor rotating across
+  questions. Claude's own search is a fourth session.
+- **Blinding:** the search tool never shows the vendor. The fourth session knows it is using WebSearch, so only its
+  grading is blind. Different sessions answer the vendor and Claude batches, so that comparison is looser.
+- **Spend:** about $1.25 at two searches per question. Linkup stops at a fixed budget ($1.35) and the run pauses there.
+- **Not comparable with the single-search scores** question for question: wording, number of searches and filters differ.
+
+```bash
+.venv/bin/python scripts/assistant_run.py setup                # then one fresh session per batch: runs/<id>/assistant/INSTRUCTIONS_*.md
+.venv/bin/python scripts/assistant_run.py status runs/<id>
+.venv/bin/python scripts/assistant_run.py finish runs/<id>     # then grade-prompts, ingest and bench3_report.py, as below
+```
 
 ## Run it
 
@@ -133,6 +159,8 @@ Run the baseline before the answer step, so its results go into the same blinded
 
 ## Caveats
 
+- **This repository is filtered out.** The questions and answers are on GitHub, so any result whose URL contains
+  `interview_linkup` is dropped for every vendor before scoring. Claude's WebSearch can't be filtered this way.
 - **Fresh rows expire on 2026-12-04.** After that, run `build_bench3.py --fetch` first: the build fails if a newer
   release supersedes a version row. Nothing detects other changes, such as a new KEV entry or a later filing.
 - **The grader is a model.** The same family of model writes the answers and grades them, in separate sessions. The

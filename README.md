@@ -45,6 +45,7 @@ scripts/
   build_bench3.py       builds the question set from source snapshots and checks key values
   validate_gold.py      schema and distribution checks
   retrieval_run.py      one search per question and arm, no LLM; blinded handoff for answering and grading
+  assistant_run.py      assistant mode: Claude Code sessions write their own queries, vendor hidden
   bench3_report.py      slices, hypotheses, paired sign tests, linkup-recommended
   search_backends.py    Linkup, Perplexity and Parallel clients, normalised to one result format
   simpleqa_grader.py    grading rubric (SimpleQA grader plus required-facts rules)

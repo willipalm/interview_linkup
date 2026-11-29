@@ -258,6 +258,7 @@ def norm(s):
 BENCHMARK_LEAK_RE = {
     "finsearchcomp": re.compile(r"finsearchcomp|linkupplatform/linkup-finance-benchmark", re.I),
     "linkup-gtm-funding": re.compile(r"linkupplatform/search-benchmarks-on-gtm-usecases", re.I),
+    "bench3": re.compile(r"interview_linkup", re.I),  # this repository, which holds bench3's questions and answers
 }
 
 
@@ -655,7 +656,8 @@ def cmd_ingest(args):
     grades = _load_handoff(run_dir, "grades.jsonl")
     latest = {(r["id"], r["arm"]): r for r in R.read_jsonl(run_dir / "retrieval.jsonl")}
     model = args.model or "claude-code-session"
-    meta.update(agent_model=f"{model} via Claude Code (1 search, results given)", judge_model=f"{model} via Claude Code",
+    meta.update(agent_model=f"{model} via Claude Code " + ("(assistant mode, writes its own searches)"
+                if meta.get("mode") == "assistant" else "(1 search, results given)"), judge_model=f"{model} via Claude Code",
                 agent_effort="n/a")
     agent_recs, judgments, counts = [], [], collections.Counter()
     for tid, (rid, arm) in key.items():
