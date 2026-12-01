@@ -195,7 +195,7 @@ Run the baseline before the answer step, so its results go into the same blinded
 
 ## Results of the 2026-11-29/30 run
 
-Single search, 64 questions, 384 answers (`runs/20261129-234509-bench3-all-retrieval`, not committed). Strict and lenient differ only on the
+Single search, 64 questions, 384 answers (`runs/20261129-234509-bench3-all-retrieval`, not committed; reports in `results/`). Strict and lenient differ only on the
 18 as-of questions: strict marks any stated post-cutoff fact incorrect, lenient only when it is given as the as-of answer.
 
 | Arm | Correct, strict (main) | Correct, lenient | As-of, strict / lenient | Date-window (10) | p50 search ms | List $ / search |

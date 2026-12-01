@@ -58,7 +58,7 @@ marks any stated fact from after the cutoff as incorrect, lenient only when it i
 - **Grades have not been checked by a person yet.** One answer key (`INV-B3-DEEP-RENT`) requires a figure the question doesn't ask for.
   It was left unchanged after the results were seen.
 
-`docs/BENCH3.md` has the sign tests and what went wrong during the run. Raw runs aren't committed.
+Full reports are in `results/`. `docs/BENCH3.md` has the sign tests and what went wrong during the run. Raw runs aren't committed.
 
 ## Earlier experiments
 
@@ -79,6 +79,7 @@ scripts/
   run_eval.py           shared scoring code, and an agent loop that needs an Anthropic key
 gold/bench3/            question set, source snapshots, spot-check sheet
 docs/                   BENCH3.md (design, hypotheses, caveats), vendor due diligence
+results/                bench3 reports: strict, lenient and assistant mode
 old_experiments/        archived earlier sets and their results
 ```
 
