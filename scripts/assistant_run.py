@@ -204,6 +204,8 @@ def cmd_search(args):
         frm, to = (d and R._iso(d) and d for d in (args.from_date, args.to_date))
     except ValueError as e:
         sys.exit(str(e))
+    if frm and to and frm > to:
+        sys.exit("--from is after --to: fix the dates and search again")
     depth = ("deep" if args.thorough else "standard") if vendor == "linkup" else None
     backend = BACKENDS[vendor](**({"depth": depth} if depth else {}))
     if not backend.available:

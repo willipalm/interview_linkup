@@ -159,6 +159,13 @@ Run the baseline before the answer step, so its results go into the same blinded
 
 ## Caveats
 
+- **Two changes during the run (2026-11-29), before any answer was written or graded.** Linkup rejected the one
+  single-day window (`LRC-B3-WIN-OFAC`, HTTP 400: start date must be before end date) on all three arms. Under rule 2 that
+  is an unsupported filter: the end date was dropped for Linkup, recorded, and those three calls were retried. No other call
+  was repeated. The Claude baseline's first item was retitled from "WebSearch summary" to "Summary", and task ids were
+  reshuffled after the baseline was added, so neither gives it away.
+- **Empty results count.** A search that succeeds with no results isn't retried. Linkup standard returned none on 5
+  questions and Perplexity on 1.
 - **This repository is filtered out.** The questions and answers are on GitHub, so any result whose URL contains
   `interview_linkup` is dropped for every vendor before scoring. Claude's WebSearch can't be filtered this way.
 - **Fresh rows expire on 2026-12-04.** After that, run `build_bench3.py --fetch` first: the build fails if a newer
@@ -185,6 +192,53 @@ Run the baseline before the answer step, so its results go into the same blinded
   for copyright. Its check runs against those sentences, not a fresh fetch.
 - **XBRL concepts differ by filer.** Each company's headline revenue concept was checked. Ford vs GM was dropped
   because Ford tags contract revenue, which excludes Ford Credit, while GM tags total revenue.
+
+## Results of the 2026-11-29/30 run
+
+Single search, 64 questions, 384 answers (`runs/20261129-234509-bench3-all-retrieval`, not committed). Strict and lenient differ only on the
+18 as-of questions: strict marks any stated post-cutoff fact incorrect, lenient only when it is given as the as-of answer.
+
+| Arm | Correct, strict (main) | Correct, lenient | As-of, strict / lenient | Date-window (10) | p50 search ms | List $ / search |
+|---|---|---|---|---|---|---|
+| parallel | 58 | 61 | 14 / 17 | 9 | 2121 | 0.005 |
+| linkup-deep | 53 | 57 | 12 / 16 | 8 | 5550 | 0.050 |
+| linkup-fast | 48 | 59 | 7 / 18 | 8 | 1021 | 0.005 |
+| linkup-recommended | 47 | 50 | 10 / 13 | 4 | 1963 | 0.014 |
+| linkup-standard | 46 | 49 | 10 / 13 | 4 | 1878 | 0.005 |
+| perplexity | 43 | 59 | 1 / 17 | 6 | 373 | 0.005 |
+| claude-websearch | 20 | 24 | 6 / 10 | 1 | not comparable | not priced |
+
+- **H1 failed against Parallel** (strict 10 vs 14, lenient 13 vs 17) and Linkup did not leak less (5 answers vs 3). Against Perplexity
+  it holds only under strict (10 vs 1, sign test p = 0.004); lenient reverses it (13 vs 17).
+- **H2 failed.** linkup-deep got 13/13 on two-document questions, and so did Perplexity and Parallel; standard 12 and fast 11 are not
+  significantly lower.
+- linkup-recommended vs Parallel over all questions: right only here 2, only there 13 (p = 0.007); lenient 0 vs 11 (p = 0.001). vs
+  Perplexity: strict 10 vs 6 (p = 0.45), lenient 2 vs 11 (p = 0.02). vs claude-websearch: 30 vs 3 (p < 0.001), one search each, the
+  summary cut at 1,500 characters.
+- linkup-standard returned nothing on 5 questions, all with a date filter. Official-site domains were in the results on 61/64 questions
+  for Parallel, 38 Perplexity, 15 linkup-deep, 9 linkup-standard and 4 linkup-fast.
+- **Assistant mode (exploratory, 26 questions):** Perplexity 26, Linkup 25, Parallel 25, Claude 24; no difference is significant.
+  Linkup's search cost per question was $0.031, Perplexity's $0.013 and Parallel's $0.011.
+
+### What happened during the run
+
+- **As-of rule.** The four main-run graders read "facts that became true only after that date count as contradicting" differently (two
+  strictly, one leniently, one both ways). One fresh grader regraded all 108 as-of answers both ways; all as-of grades come from it. Strict
+  was named as the main score after the first grader reported the issue and before any score was seen by vendor. The regrader flagged
+  T0357, T0282, T0302 and T0062 as close calls.
+- **Assistant mode.** Answering subagents shared a temp folder and overwrote each other's scripts for about 100 seconds: 10 tasks were rerun
+  in fresh sessions, chosen by timing (nine tasks searched before their batch moved to a private folder, plus one the session reported).
+  Batches b2 and b3, and two rerun tasks, had trimmed search output (in b2 Linkup's text was cut to 54%, the others' to about 72%), so 46
+  tasks were re-answered from their saved full results. Their queries were written from the trimmed output. The Claude arm reused facts
+  between tasks on six questions and made 4.2 searches per question. One query (A099) lost its dollar amounts to the shell, and one A028
+  query used a figure Claude remembered. Reported search costs leave out the dropped searches. A002 cites one page its searches didn't
+  return.
+- **Main run.** Answers were written in 12 shards of 32 tasks, none with the same question twice, and the logs show every task file was read
+  in full. Grading put all six answers to a question in front of one grader. Some Claude-baseline searches ran on Nov 30, a day after the
+  vendors'. The baseline's 64 outputs were rebuilt by script from the tool's own output, dropping a reminder line that identified the tool.
+  Sessions also start with the project memory index and git status in view, which name vendors but hold no answers.
+- The baseline's first item is a summary with no URL, so the answering session can tell that arm is different.
+- Grades are not yet checked by a person. Around 30 should be, starting with the close calls above.
 
 ## Earlier experiments
 

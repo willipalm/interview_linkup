@@ -832,7 +832,7 @@ def cmd_add_baseline(args):
             reworded.append(tid)
         if (rid, BASELINE_ARM) in have:
             continue
-        results = ([{"url": None, "title": "WebSearch summary", "content": (o.get("text") or "")[:CONTENT_CHARS],
+        results = ([{"url": None, "title": "Summary", "content": (o.get("text") or "")[:CONTENT_CHARS],
                      "published_date": None, "last_updated": None}] if o.get("text") else [])
         results += [{"url": x.get("url"), "title": x.get("title"), "content": "", "published_date": None, "last_updated": None}
                     for x in (o.get("links") or [])][:R.TOP_K]

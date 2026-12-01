@@ -46,6 +46,7 @@ class Backend:
     name = "base"
     key_env = ""
     supports = {"include": True, "exclude": True, "from_date": True, "to_date": True, "prioritize": False}
+    single_day_unsupported = False
 
     def __init__(self, **opts):
         self.opts = opts
@@ -69,6 +70,11 @@ class Backend:
         unsupported = [f for f, v in (("include", include), ("exclude", exclude),
                                       ("from_date", from_date), ("to_date", to_date), ("prioritize", prioritize))
                        if v and not self.supports[f]]
+        # Linkup rejects fromDate == toDate (HTTP 400, "fromDate must be before toDate"), so it can't bound a single day:
+        # treated like any unsupported filter. The end date is dropped and recorded; the query text still has the date.
+        if self.single_day_unsupported and from_date and from_date == to_date:
+            to_date = None
+            unsupported.append("to_date")
         body = self._body(query, k=k, include=include, exclude=exclude,
                           from_date=_date(from_date), to_date=_date(to_date), depth=depth, prioritize=prioritize)
         t0 = time.perf_counter()
@@ -92,6 +98,7 @@ class Linkup(Backend):
     key_env = "LINKUP_API_KEY"
     url = "https://api.linkup.so/v1/search"
     supports = {**Backend.supports, "prioritize": True}
+    single_day_unsupported = True
     # Linkup documents a <guidance><priority> block for this, but in our probes (2026-11-23) it didn't
     # change standard-depth results. A plain instruction did: Linkup's standard/deep agent follows
     # instructions in the query. fast/flash are keyword-only and ignore instructions, so the line is
